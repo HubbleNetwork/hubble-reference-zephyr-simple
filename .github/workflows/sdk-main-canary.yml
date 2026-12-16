@@ -15,13 +15,13 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       # action-zephyr-setup runs `west init -l` + `west update`, which
       # honors west.yml. With revision: main on hubble-device-sdk, this
       # checks out the current tip of HubbleNetwork/hubble-device-sdk@main.
       - name: Setup Zephyr workspace
-        uses: zephyrproject-rtos/action-zephyr-setup@v1
+        uses: zephyrproject-rtos/action-zephyr-setup@cc223fe61661d8573c1cd3f95f72f90cce729ae9 # v1.0.16
         with:
           app-path: .
           toolchains: arm-zephyr-eabi
